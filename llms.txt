@@ -44,6 +44,7 @@
 - [CPP Death Benefit: How Much It Pays and Who Can Apply](https://theestateorganiser.ca/blog/cpp-death-benefit/): The CPP death benefit is a one-time payment of up to $5,000. Who qualifies, who applies first, the ISP1200 form and how Quebec differs.
 - [Cancelling CPP and OAS After a Death: The Month-of-Death Rule](https://theestateorganiser.ca/blog/cancel-cpp-oas-after-death/): CPP and OAS are paid for the month a person dies, and anything after that must be returned. How to tell Service Canada, what proof it may ask for, and how to send money back.
 - [Final Tax Return After a Death in Canada: Deadlines and Forms](https://theestateorganiser.ca/blog/final-tax-return-after-death/): Who files the final T1 return for someone who died, when it is due, the three optional returns, and how to send it to the CRA.
+- [CRA Clearance Certificate (TX19): When an Executor Needs One](https://theestateorganiser.ca/blog/clearance-certificate-tx19/): A clearance certificate confirms an estate's taxes are paid before the executor distributes assets. When to ask for one with Form TX19, what to send, and how long the CRA takes.
 
 ## Comparison
 
